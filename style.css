@@ -1,0 +1,110 @@
+header {
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+}
+
+h1, h2 {
+  font-family: 'Segoe UI', sans-serif;
+  font-weight: bold;
+}
+/* Navbar estilo dev */
+.navbar {
+    background-color: #1e1e2f; /* fundo escuro tipo VSCode */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.6);
+}
+
+.navbar .nav-link {
+    color: #e0e0e0; /* cinza claro */
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.navbar .social-icons i {
+  color: #00008B; /* azul escuro */
+  transition: 0.3s;
+}
+
+.navbar .social-icons i:hover {
+  color: #1E90FF; /* azul claro quando passa o rato */
+}
+
+.navbar .nav-link:hover {
+    color: #00c6ff; /* azul neon */
+    text-shadow: 0 0 8px #00c6ff;
+}
+
+.navbar-brand {
+    font-family: 'Fira Code', monospace; /* fonte de programador */
+    font-size: 5.4rem;
+    color: #00c6ff;
+    letter-spacing: 1px;
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.navbar .social-icons i {
+  font-size: 28px;
+  color: #4284aa;  /* azul escuro */
+  transition: 0.3s;
+}
+
+.navbar .social-icons i:hover {
+  color: #1E90FF;  /* azul claro ao passar o rato */
+}
+
+.navbar .social-icons a {
+  margin-left: 15px;
+}
+
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Banner estilo terminal */
+#banner {
+    background: linear-gradient(135deg, #0f2027, #203a43, #00c6ff); /* dark gradient */
+    color: #e0e0e0; 
+    padding: 10% 0;
+    text-align: left;
+}
+
+.promo-title {
+    font-family: 'Fira Code', monospace; /* fonte estilo IDE */
+    font-size: 48px;
+    font-weight: 700;
+    color: #00eeff; /* verde água neon */
+    text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc;
+}
+
+#banner p {
+    font-size: 18px;
+    color: #b0b0b0;
+}
+
+.carousel-caption h5 {
+  font-family: 'Fira Code', monospace;
+  font-size: 2rem;
+  background: rgba(0, 0, 0, 0.6); /* fundo escuro transparente tipo terminal */
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: #00ffcc; /* cor estilo neon */
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+.carousel-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(74, 100, 120, 0.4); /* overlay escuro */
+  z-index: 1;
+}
+
+.carousel-caption {
+  z-index: 2; /* garante que o texto aparece por cima do overlay */
+}
