@@ -108,3 +108,68 @@ h1, h2 {
 .carousel-caption {
   z-index: 2; /* garante que o texto aparece por cima do overlay */
 }
+
+#skills
+{
+  background: linear-gradient(135deg, #001f3f, #025fb0);
+  color: #000000;
+}
+#skills img {
+  transition: transform 0.3s;
+}
+
+#skills img:hover {
+  transform: scale(1.2);
+}
+
+#skills h4 {
+  color: #1E90FF;
+  margin-top: 10px;
+}
+
+#skills h2, #projects h2, #about h2 {
+  font-family: "JetBrains Mono", "Courier New", monospace;
+  color: var(--accent-2);
+  letter-spacing: 0.6px;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  color: #c5dbe9
+}	
+
+
+#skills img {
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 18px rgba(0,0,0,0.6));
+}
+
+.main-footer {
+  background-color: #1d2b45 !important;
+  position: relative;
+}
+.social-media-bar {
+  background-color: #30466e;
+}
+.social-icon-base {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 1.35rem; 
+  margin: 0 7px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+.social-icon-base:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+.facebook-icon { background-color: #3b5998; color: white; }
+.instagram-icon { background-color: #e1306c; color: white; } 
+.twitter-icon { background-color: #1da1f2; color: white; }
+.whatsapp-icon { background-color: #25d366; color: white; }
+.linkedin-icon { background-color: #0077b5; color: white; }
+.snapchat-icon { background-color: #fffc00; color: black; }
