@@ -144,6 +144,77 @@ h1, h2 {
   filter: drop-shadow(0 6px 18px rgba(0,0,0,0.6));
 }
 
+
+/* ===== ABOUT ME SECTION ===== */
+#About {
+  background: linear-gradient(135deg, #080808, #203a43, #2a97b5); /* Fundo escuro tipo GitHub Dark */
+  color: #c9d1d9; /* Texto claro */
+  font-family: "JetBrains Mono", "Courier New", monospace; /* Estilo programador */
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 80px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Efeito de "linhas de código" no fundo */
+#About::before {
+  content: "</>";
+  position: absolute;
+  font-size: 14rem;
+  color: rgba(255, 255, 255, 0.03);
+   top: 15%;
+  left: 30%;
+  z-index: 0;
+}
+
+/* Título */
+#About .title {
+  color: #58a6ff;
+  font-weight: 600;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Texto */
+#About p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 1.2rem;
+  z-index: 1;
+  position: relative;
+}
+
+/* Imagem */
+#About img {
+  border: 3px solid #58a6ff;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#About img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(88, 166, 255, 0.5);
+}
+
+/* Botão CV */
+#About .btn-outline-info {
+  border-color: #58a6ff;
+  color: #58a6ff;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+#About .btn-outline-info:hover {
+  background-color: #58a6ff;
+  color: #0d1117;
+  box-shadow: 0 0 15px rgba(88, 166, 255, 0.6);
+}
+
+
+
 .main-footer {
   background-color: #1d2b45 !important;
   position: relative;
